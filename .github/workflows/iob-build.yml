@@ -1,0 +1,28 @@
+name: IoB C++ Build and Smoke Test
+
+on:
+  push:
+    paths:
+      - "projects/iob-health-management/**"
+      - ".github/workflows/iob-build.yml"
+  pull_request:
+    paths:
+      - "projects/iob-health-management/**"
+      - ".github/workflows/iob-build.yml"
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/iob-health-management
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up C++ compiler
+        run: sudo apt-get update && sudo apt-get install -y g++
+      - name: Compile with warnings enabled
+        run: g++ -std=c++17 -Wall -Wextra -Wpedantic -O2 IoB_Advanced_Health_Management_System.cpp -o iob_system
+      - name: Run workflow smoke test
+        run: bash tests/smoke_test.sh
