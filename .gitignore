@@ -1,0 +1,14 @@
+# IoB runtime data: may contain sensitive health-related information
+projects/iob-health-management/iob_users.txt
+projects/iob-health-management/iob_health_records.txt
+projects/iob-health-management/iob_devices.txt
+projects/iob-health-management/iob_activity_log.txt
+projects/iob-health-management/iob_health_report.csv
+projects/iob-health-management/backup_iob_*.txt
+projects/iob-health-management/iob_system
+projects/iob-health-management/iob_system.exe
+
+# Common local build artifacts
+*.o
+*.out
+*.exe
