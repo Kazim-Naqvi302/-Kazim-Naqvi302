@@ -38,13 +38,23 @@ A C++ console application for fuel stock, pricing, sales, receipts, transaction 
 
 *Educational prototype: uses local text files and demonstration credentials; not production-ready business software.*
 
-### 2. Smart Cashless Payment & Security System
+### 2. Internet of Bodies (IoB) Monitor
+
+A C++17 educational simulation of connected wearable data, with admin login, manual and simulated readings, history, local storage, report export, and privacy guidance.
+
+- [Project documentation and build instructions](projects/internet-of-bodies/README.md)
+- [Complete C++ source code](projects/internet-of-bodies/Internet_of_Bodies_Monitor.cpp)
+- [Project cover](projects/internet-of-bodies/assets/iob-cover.svg) · [System workflow](projects/internet-of-bodies/assets/iob-workflow.svg)
+
+*Educational simulation only: no real sensor integration, medical diagnosis, or clinical decision support.*
+
+### 3. Smart Cashless Payment & Security System
 A C++ learning project focused on a simulated payment workflow, user access, transaction records, and basic security concepts. It is an educational simulation, not a real payment service.
 
-### 3. AI Smart Virtual Assistant
+### 4. AI Smart Virtual Assistant
 An exploration of a bilingual assistant concept, with planned features such as command handling, helpful responses, and voice interaction.
 
-### 4. Internet of Bodies (IoB)
+### 5. Internet of Bodies (IoB)
 An academic technology project exploring connected devices, health-related data, potential applications, benefits, and privacy and security considerations.
 
 ## What I Can Help With
