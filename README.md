@@ -65,3 +65,10 @@ I welcome collaboration, feedback, and opportunities to learn.
 ---
 
 *Thanks for visiting my profile. Feel free to explore my repositories and follow my learning journey!*
+
+
+## Featured project visuals
+
+![Petrol Pump Management System cover](assets/petrol-pump-cover.svg)
+
+![System workflow](assets/system-workflow.svg)
