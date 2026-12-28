@@ -27,10 +27,16 @@ I enjoy combining creative marketing with practical technology. I am building sk
 
 ## Featured Project Work
 
-These are the project areas I am developing and documenting. Repository links will be added as each project is published.
+Explore the published project below, along with other concepts currently being developed.
 
-### 1. Petrol Pump Management System
-A C++ project concept for managing fuel sales, customer transactions, billing, and daily records in an organized way.
+### 1. Advanced Petrol Pump Management System
+A C++ console application for fuel stock, pricing, sales, receipts, transaction search, employee and customer records, and expense tracking.
+
+- [Project documentation and build instructions](projects/petrol-pump-management/README.md)
+- [Complete C++ source code](projects/petrol-pump-management/Advanced_Petrol_Pump_Management_System.cpp)
+- [Project cover](assets/petrol-pump-cover.svg) · [System workflow](assets/system-workflow.svg)
+
+*Educational prototype: uses local text files and demonstration credentials; not production-ready business software.*
 
 ### 2. Smart Cashless Payment & Security System
 A C++ learning project focused on a simulated payment workflow, user access, transaction records, and basic security concepts. It is an educational simulation, not a real payment service.
