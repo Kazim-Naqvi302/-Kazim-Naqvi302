@@ -35,6 +35,7 @@ A C++ console application for fuel stock, pricing, sales, receipts, transaction 
 - [Project documentation and build instructions](projects/petrol-pump-management/README.md)
 - [Complete C++ source code](projects/petrol-pump-management/Advanced_Petrol_Pump_Management_System.cpp)
 - [Project cover](assets/petrol-pump-cover.svg) · [System workflow](assets/system-workflow.svg)
+- [Live Demo — Open the deployed system](https://petrol-pump-56f417.netlify.app)
 
 *Educational prototype: uses local text files and demonstration credentials; not production-ready business software.*
 
